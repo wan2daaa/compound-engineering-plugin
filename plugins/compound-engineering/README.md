@@ -15,6 +15,12 @@ After installing, run `/ce-setup` in any project. It diagnoses your environment,
 
 ## Skills
 
+### Getting Started
+
+| Skill | Description |
+|-------|-------------|
+| `using-compound-engineering` | Route the user to the right CE skill based on repo state. Use when unsure where to start, which skill to run next, or when stuck. Also detects setup gaps and offers to dispatch `/ce-setup` |
+
 ### Core Workflow
 
 The primary entry points for engineering work, invoked as slash commands:
